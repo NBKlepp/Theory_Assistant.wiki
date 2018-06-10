@@ -4,7 +4,7 @@ Theory Assistant was written as a tool to aid instructors and instructors' assis
 
 # The Assignment 
 
-This autograder is written to evaluate an assignment which would typically be assigned to students in an introductory course on formal languages and automata. The exercises in this assignment come from the text \_Introduction to the Theory of Computation; 3ed_; they are exercises 1.4.a 1.4.c, 1.5.c, and 1.5.d. Here are the exercises: 
+This autograder is written to evaluate an assignment which would typically be assigned to students in an introductory course on formal languages and automata. The exercises in this assignment come from the text \_Introduction to the Theory of Computation; 3ed_; they are exercises 1.4.a 1.4.c, 1.5.c, and 1.5.d. Here is the assignment:
 
 ## Provide DFAs which recognize the following languages, all of which are over the alphabet {a,b}:
 ### 1.4.a 
