@@ -32,4 +32,4 @@ The set of states is a required part of the description of a DFA. An example of 
 The alphabet of the machine is a required part of the description of a DFA. An example of the syntax for describing the alphabet is `S={0,1};`. This would describe a set of symbols for a machine with an alphabet with just two symbols. The description begins with `S=` and the set of symbols is descrbied by a comma separated list enclosed in squiggly brackets. 
 
 ## The Transition Function
-The transition function is described 
+The transition function is described over a number of zero or more lines. Each pre-image of the transition function is mapped to an image by the following syntax: `d(q,a)=q';`, where `(q,a)` is the pre-image, and `q'` is the image. `` ∂
