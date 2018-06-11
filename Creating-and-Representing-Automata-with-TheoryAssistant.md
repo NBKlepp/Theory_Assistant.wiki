@@ -1,21 +1,3 @@
-# Automatic Grading with Theory Assistant 
- 
-Theory Assistant was written as a tool to aid instructors and instructors' assistants in administering courses in the subject of Formal Languages and Finite Automata, specifically to provide an API and framework to assist in the automated evaluation of exercises in the subject. This document is designed as an outline on how to use the TheoryAssistant package to design an "autograder" for evaluating submissions for exercises on designing finite automata for regular languages. The autograder is implemented in the SampleGrader directory of this repository. Please refer to the code in that directory for clarification. 
-
-# The Assignment 
-
-This autograder is written to evaluate an assignment which would typically be assigned to students in an introductory course on formal languages and automata. The exercises in this assignment come from the text \_Introduction to the Theory of Computation; 3ed_; they are exercises 1.4.a 1.4.c, 1.5.c, and 1.5.d. Here is the assignment:
-
-## Provide DFAs which recognize the following languages, all of which are over the alphabet {a,b}:
-### 1.4.a 
-the set of all strings that have at least three a's and at least two b's. 
-### 1.4.c 
-the set of all strings that have at an even number of a's and one or two b's. 
-### 1.5.c 
-the set of all strings that contain neither the substring ab nor the substring ba
-### 1.5.d 
-all strings which are not in the language a*b*
-
 # GrafState Syntax
 
 A submission from a student solving the above exercises will consist of an  archive of files describing DFAs which recognize the above languages in a syntax modeled on the [GrafState](http://cyn.io/grafstate/) syntax. GrafState is a tool developed by Prof. Bill Hollingsworth at the University of Georgia as a tool to aid undergraduate students in the exploration of formal languages and automata.  A DFA is a five tuple, M=(Q,S,D,q0,F), where Q is the set of states, S is an alphabet (a set of symbols), D is a transition function with domain Q cross S and range Q, q0 is the start state of the machine, and F is the set of accept states. The syntax for describing such a machine follows:
