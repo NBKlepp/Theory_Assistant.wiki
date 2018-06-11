@@ -1,4 +1,15 @@
-# GrafState Syntax
+The core of the TheoryAssistant package is they representation of the Deterministic Finite Automaton (DFA) and Non-deterministic Finite Automaton (NFA) found in the classes of the same name. The public API for those classes includes constructors and various other methods useful in the design, analysis and evaluation of formal languages. 
+
+# The Public API
+
+There are several instance methods in the public API for the NFA and DFA classes which a user may find useful. The following is a description of those useful methods. 
+
+1. Compute : The compute method takes a string as a parameter and returns a boolean value: `true` if the calling machine accepts the string and `false` otherwise. 
+
+2. Equals : The equals method takes another finite automaton as a parameter and returns a boolean value: `true` if the calling machine recognizes the same language as the parameter machine, and `false` otherwise. 
+
+3. 
+
 
 A submission from a student solving the above exercises will consist of an  archive of files describing DFAs which recognize the above languages in a syntax modeled on the [GrafState](http://cyn.io/grafstate/) syntax. GrafState is a tool developed by Prof. Bill Hollingsworth at the University of Georgia as a tool to aid undergraduate students in the exploration of formal languages and automata.  A DFA is a five tuple, M=(Q,S,D,q0,F), where Q is the set of states, S is an alphabet (a set of symbols), D is a transition function with domain Q cross S and range Q, q0 is the start state of the machine, and F is the set of accept states. The syntax for describing such a machine follows:
 
