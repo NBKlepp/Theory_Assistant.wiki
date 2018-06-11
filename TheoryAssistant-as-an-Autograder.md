@@ -7,7 +7,7 @@ Theory Assistant was written as a tool to aid instructors and instructors' assis
 This autograder is written to evaluate an assignment which would typically be assigned to students in an introductory course on formal languages and automata. The exercises in this assignment come from the text _Introduction to the Theory of Computation; 3ed_, by Michael Sipser; they are exercises 1.4.a 1.4.c, 1.5.c, and 1.5.d. Here is the assignment:
 
 ## Provide DFAs which recognize the following languages, all of which are over the alphabet {a,b}:
- 1.4.a. - the set of all strings that have at least three a's and at least two b's. 
- 1.4.c - the set of all strings that have at an even number of a's and one or two b's. 
- 1.5.c - the set of all strings that contain neither the substring ab nor the substring ba
- 1.5.d - all strings which are not in the language a\*b\*
+ 1. exercise 1.4.a : the set of all strings that have at least three a's and at least two b's. 
+ 2. exercise 1.4.c : the set of all strings that have at an even number of a's and one or two b's. 
+ 3. exercise 1.5.c : the set of all strings that contain neither the substring ab nor the substring ba
+ 4. exercise 1.5.d : all strings which are not in the language a\*b\*
