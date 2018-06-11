@@ -40,3 +40,16 @@ The start state is a required part of the description of a DFA. The syntax for t
 
 ## The Accept States
 The set of accept states is a required part of the description of a DFA. The syntax for the description of the set of accept states is `F={q1,q2,q3};`. The set of accept states, `F`, must be a subset of the set of states, `Q`. The description begins with `F=` and the set of states is described by a comma separated list enclosed in squiggly brackets. See the note below in regards to the "NullState" question.
+
+## Sample Machine Description
+The following is a sample description of a DFA which recognizes all strings over the alphabet {0,1} which contain an even number of characters. 
+
+`title="Sample_Machine";
+Q = {q0,q1};
+S = {0,1};
+d(q0,0)=q1;
+d(q0,1)=q1;
+d(q1,0)=q0;
+d(q1,1)=q0;
+q0=q0;
+F={q0};`
