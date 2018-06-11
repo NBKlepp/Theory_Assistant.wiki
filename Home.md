@@ -1,1 +1,1 @@
-Welcome to the Theory_Assistant wiki!
+This Wiki is intended to familiarize users with the TheoryAssistant package as well as provide a sample implementation of an autograder for a typical assignment one would see in an introductory undergraduate course on the theory of computation. 
