@@ -4,6 +4,6 @@ A good starting is a the introduction to the more useful methods in the [public 
 
 From there, proceed to a description of the [GrafState syntax](https://github.com/NBKlepp/Theory_Assistant/wiki/Describing-Automata-with-the-GrafState-Syntax) for describing finite automata. Next, move on to the  description of the [Parser class](www.google.com) which is used to instantiate objects of the Finite Automata classes from descriptions in GrafState syntax. 
 
-Finally,  see the sample autograder page which describes a sample assignment and the autograder written for that assignment using the TheoryAssistant package. 
+Finally,  see the [sample autograder](https://github.com/NBKlepp/Theory_Assistant/wiki/TheoryAssistant-as-an-Autograder) page which describes a sample assignment and the autograder written for that assignment using the TheoryAssistant package. 
 
 Good luck and god speed! 
