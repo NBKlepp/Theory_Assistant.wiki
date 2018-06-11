@@ -2,6 +2,8 @@ The core of the TheoryAssistant package is the representation of the Determinist
 
 There are several instance methods in the public API for the NFA and DFA classes which a user may find useful. The following is a description of some of those useful methods. 
 
+#The Public API of the NFA and DFA Classes
+
 1. Compute : The compute method takes a string as a parameter and returns a boolean value: `true` if the calling machine accepts the string and `false` otherwise. 
 
 2. ComputeRecord : The compute record method returns the same information as the compute method, as well as the computational history of computing the string on the machine.  
