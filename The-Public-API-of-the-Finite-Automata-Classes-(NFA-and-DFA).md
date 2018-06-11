@@ -1,7 +1,5 @@
 The core of the TheoryAssistant package is the representation of the Deterministic Finite Automaton (DFA) and Non-deterministic Finite Automaton (NFA) found in the classes of the same name. The public API for those classes includes constructors and various other methods useful in the design, analysis and evaluation of formal languages. 
 
-# The Public API
-
 There are several instance methods in the public API for the NFA and DFA classes which a user may find useful. The following is a description of some of those useful methods. 
 
 1. Compute : The compute method takes a string as a parameter and returns a boolean value: `true` if the calling machine accepts the string and `false` otherwise. 
