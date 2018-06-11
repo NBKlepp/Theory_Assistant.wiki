@@ -14,4 +14,4 @@ the set of all strings that have at an even number of a's and one or two b's.
 ### 1.5.c 
 the set of all strings that contain neither the substring ab nor the substring ba
 ### 1.5.d 
-all strings which are not in the language a*b*
+all strings which are not in the language a\*b\*
