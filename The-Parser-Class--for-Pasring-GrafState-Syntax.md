@@ -10,4 +10,4 @@ The Parser class contains the following public methods:
 
 # Next Steps
 
-Next up, take a look at the sample assignment and autograder to get a feel for how you can use TheoryAssistant on your own. 
+Next up, take a look at the [sample assignment and autograder](https://github.com/NBKlepp/Theory_Assistant/wiki/TheoryAssistant-as-an-Autograder) to get a feel for how you can use TheoryAssistant on your own. 
