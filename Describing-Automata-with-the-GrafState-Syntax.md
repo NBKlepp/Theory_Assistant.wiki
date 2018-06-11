@@ -22,7 +22,7 @@ Now let's look closer at the individual pieces of the above description.
 White space in the description of a formal automata is ignored. Statements (lines) are separated by semicolons.
 
 ## The Title
-Each machine description may contain an optional title specification. The syntax for the title description is `title = "some title";. The only valid characters in a title are alphanumeric characters (a-z, A-Z, 0-9), underscores, and white space. White space IS NOT ignored in describing a title. Please note that the title is the ONLY portion of the DFA description which is optional.
+Each machine description may contain an optional title specification. The syntax for the title description is `title = "some title";`. The only valid characters in a title are alphanumeric characters (a-z, A-Z, 0-9), underscores, and white space. White space IS NOT ignored in describing a title. Please note that the title is the ONLY portion of the DFA description which is optional.
 
 ## The Set of States
 The set of states is a required part of the description of a DFA. The syntax for the description of the set of states is `Q={q1,q2,q3};`. This would describe a set of states for a machine with three states. The description begins with `Q=` and the set of states is described by a comma separated list enclosed in squiggly brackets. See the note below in regards to the "NullState" question.
