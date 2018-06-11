@@ -41,17 +41,42 @@ The start state is a required part of the description of a DFA. The syntax for t
 ## The Accept States
 The set of accept states is a required part of the description of a DFA. The syntax for the description of the set of accept states is `F={q1,q2,q3};`. The set of accept states, `F`, must be a subset of the set of states, `Q`. The description begins with `F=` and the set of states is described by a comma separated list enclosed in squiggly brackets. See the note below in regards to the "NullState" question.
 
-## Sample Machine Description
-The following is a sample description of a DFA which recognizes all strings over the alphabet {0,1} which contain an even number of characters. 
+## First Sample Machine Description
+The following is a sample description of a DFA which recognizes all strings over the alphabet {0,1} which contain an even number of characters: 
 
-```
-title="Sample_Machine";
+```title="Sample_Machine1";
 Q = {q0,q1};
 S = {0,1};
 d(q0,0)=q1;
 d(q0,1)=q1;
 d(q1,0)=q0;
 d(q1,1)=q0;
+q0=q0;
+F={q0};
+```
+
+## Second Sample Machine Description
+Some times all of the states and transitions in a DFA are not necessary to understanding the function of the machine, and it is often the case that a machine is actually more clear when it employs a "null state" or "dead state" which the machine cannot leave once it enters the state. In this case the transition function from the null state on any symbol in the alphabet is back to the null state. The theory assistant syntax allows machines to be designed with an implicit null state according to the following rule: for any state, q, and any symbol, a, if an image for the pre-image (q,a) is not explicitly defined in the description of the machine then it is assumed that the following transition is intended: `d(q,a)=NullState`. In this case, the NullState need not be included in the set of states either; the existence of the NullState and any pre-image to image relations concerning it are all inferred implicitly. The following is a valid description of a machine which recognizes all strings over the alphabet {0,1} which do not contain any 1's:
+
+```
+title="Sample_Machine2a";
+Q = {q0};
+S = {0,1};
+d(q0,0)=q1;
+q0=q0;
+F={q0};
+```
+
+In this case the existence of the Null State is inferred and the following is an equivalent, more explicit description of the same machine: 
+
+```
+title="Sample_Machine2b";
+Q = {q0,NullState};
+S = {0,1};
+d(q0,0)=q1;
+d(q0,1)=NullState;
+d(NullState,0)=NullState
+d(NullState,1)=NullState
 q0=q0;
 F={q0};
 ```
