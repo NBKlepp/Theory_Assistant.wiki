@@ -18,3 +18,5 @@ There are several instance methods in the public API for the NFA and DFA classes
 
 8. RecognizesEmptyLanguage : This method is callable on a finite automaton and returns a boolean value: true if the language of the machine is the empty set and false otherwise. 
 
+9. DFAify() : This method is callable on a finite automaton and returns a new DFA object which recognizes the same language as the calling object. 
+
