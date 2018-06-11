@@ -66,3 +66,7 @@ d(NullState,1)=NullState
 q0=q0;
 F={q0};
 ```
+
+# Next Steps
+
+Next up, familiarize yourself with the [parser class](https://github.com/NBKlepp/Theory_Assistant/wiki/The-Parser-Class--for-Pasring-GrafState-Syntax) for parsing GrafState syntax, a very simple class which provides a very necessary function.
