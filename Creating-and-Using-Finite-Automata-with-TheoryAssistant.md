@@ -20,7 +20,7 @@ There are several instance methods in the public API for the NFA and DFA classes
 
 8. RecognizesEmptyLanguage : This method is callable on a finite automaton and returns a boolean value: true if the language of the machine is the empty set and false otherwise. 
 
-# Grafstate Syntax
+# Instantiating Automata with Grafstate Syntax
 
 You may be turned off by the cumbersome header for the constructor method for the finite automata classes. In deed, the class constructors are tedious and require the creation and specification of a number of lengthy data structures which is inconvenient at best. For this reason, a simplified syntax for describe finite automata is needed, and, luckily, a suitable syntax already exists. The following is a description of an alternative syntax for describing machines which may be used with the TheoryAssistant package, a syntax modeled on the [GrafState](http://cyn.io/grafstate/) syntax. GrafState is a tool developed by Prof. Bill Hollingsworth at the University of Georgia as an aid undergraduate students in the exploration of formal languages and automata.  
 
