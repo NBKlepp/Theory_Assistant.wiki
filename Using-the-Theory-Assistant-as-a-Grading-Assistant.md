@@ -44,7 +44,7 @@ The set of accept states is a required part of the description of a DFA. The syn
 ## Sample Machine Description
 The following is a sample description of a DFA which recognizes all strings over the alphabet {0,1} which contain an even number of characters. 
 
-`title="Sample_Machine";`
+`title="Sample_Machine";` <br/><br/>
 `Q = {q0,q1};`
 `S = {0,1};`
 `d(q0,0)=q1;`
