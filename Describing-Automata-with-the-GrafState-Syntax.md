@@ -1,10 +1,8 @@
-# Instantiating Automata with Grafstate Syntax
-
 You may be turned off by the cumbersome header for the constructor method for the finite automata classes. In deed, the class constructors are tedious and require the creation and specification of a number of lengthy data structures which is inconvenient at best. For this reason, TheoryAssistant uses a simpler syntax to describe and instantiate machine, one which is modeled on the [GrafState](http://cyn.io/grafstate/) syntax. GrafState is a tool developed by Prof. Bill Hollingsworth at the University of Georgia as an aid to undergraduate students in the exploration of formal languages and automata.  
 
 A DFA is a five tuple, M=(Q,S,D,q0,F), where Q is the set of states, S is an alphabet (a set of symbols), D is a transition function with domain Q cross S and range Q, q0 is the start state of the machine, and F is the set of accept states. The following is a sample description of a machine in grafstate syntax as well as a description of each of the relevant parts of the description following.
 
-## First Sample Machine Description
+# First Sample Machine Description
 
 The following is a description of a DFA which recognizes all strings over the alphabet {0,1} which have an even length: 
 
@@ -41,7 +39,7 @@ The start state is a required part of the description of a DFA. The syntax for t
 ### The Accept States
 The set of accept states is a required part of the description of a DFA. The syntax for the description of the set of accept states is `F={q1,q2,q3};`. The set of accept states, `F`, must be a subset of the set of states, `Q`. The description begins with `F=` and the set of states is described by a comma separated list enclosed in squiggly brackets. See the note below in regards to the "NullState" question.
 
-## Second Sample Machine Description
+## Machines with Implicit Reject States and Transitions
 Some times all of the states and transitions describing a DFA are not necessary to understanding the function of the machine; in fact it is often the case that a machine is actually more clear when it employs an implicit "null state" or "dead state" which the machine cannot leave once it enters the state. The theory assistant syntax allows machines to be designed with an implicit null state according to the following rule: for any state, `q`, and any symbol, `a`, if no image in the transition function is explicitly defined for the pre-image `(q,a)` then it is assumed that the following transition is intended: `d(q,a)=NullState`. In this case, the NullState need not be included in the set of states either: the existence of both the NullState and any pre-image to image relationships concerning the null state are all implicitly defined. 
 
 The following is a valid description of a machine which recognizes all strings over the alphabet {0,1} which do not contain any 1's:
