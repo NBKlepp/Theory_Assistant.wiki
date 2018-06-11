@@ -20,3 +20,4 @@ There are several instance methods in the public API for the NFA and DFA classes
 
 9. DFAify() : This method is callable on a finite automaton and returns a new DFA object which recognizes the same language as the calling object. 
 
+10. toString() : a toString() method is implemented which displays the individual members of the 5-tuple which define a finite automaton in verbose format. See the page describing the GrafState syntax for clarification on how the toString() is printed. 
