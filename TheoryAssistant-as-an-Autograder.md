@@ -11,3 +11,7 @@ This autograder is written to evaluate an assignment which would typically be as
  2. exercise 1.4.c : the set of all strings that have at an even number of a's and one or two b's. 
  3. exercise 1.5.c : the set of all strings that contain neither the substring ab nor the substring ba
  4. exercise 1.5.d : all strings which are not in the language a\*b\*
+
+# The Submission
+
+Each of the above languages is a regular language, and as such there is a DFA which recognizes each of them. The DFA which recognizes each of the languages can be described in the GrafState syntax, and a Parser object will be capable of parsing those descriptions for evaluation by the TheoryAssistant. The 
