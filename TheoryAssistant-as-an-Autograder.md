@@ -14,4 +14,14 @@ This autograder is written to evaluate an assignment which would typically be as
 
 # The Submission
 
-Each of the above languages is a regular language, and as such there is a DFA which recognizes each of them. The DFA which recognizes each of the languages can be described in the GrafState syntax, and a Parser object will be capable of parsing those descriptions for evaluation by the TheoryAssistant. The 
+Each of the above languages is a regular language, and as such there is a DFA which recognizes each of them. The DFA which recognizes each of the languages can be described in the GrafState syntax, and a Parser object will be capable of parsing those descriptions for evaluation by the TheoryAssistant. To grade this assignment with an autograder written with the TheoryAssistant, a student would be asked to provide a submission consisting of a tarball of four files, one file describing (in GrafState syntax) a machine which recognizes one of the above languages. A sample (extracted) submission is included in this repo. It should be noted that: 
+
+1. The sample submission for exercise 1.4a contains a machine description syntax error, in that the transition function description `d(A0,a)=B5` is invalid since the state `B5` is not a member of the set of states.
+
+2. There is no submission for exercise 1.5d. 
+
+Both of these are toy examples of submission errors likely to be encountered in a submission for an assignment from a student, and both are gracefully handled in the autograder implementation. 
+
+# The Solution
+
+A solution set for this assignment has also been provided in this repo. In fact, two solution sets have bee provided. The difference between the two solution sets is explained below. 
