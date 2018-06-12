@@ -18,7 +18,9 @@ Each of the above languages is a regular language, and as such there is a DFA wh
 
 2. There is no submission for exercise 1.5d. 
 
-Both of these are toy examples of submission errors likely to be encountered in a submission for an assignment from a student, and both are gracefully handled in the autograder implementation. 
+3. The naming convention for the directory structure of the submission tarball is entirely arbitrary and can be altered ad hoc by any instructor / assistant. 
+
+The first two submission errors are toy examples of submission errors likely to be encountered in a submission for an assignment from a student, and both are gracefully handled in the autograder implementation. 
 
 # The Solution
 
