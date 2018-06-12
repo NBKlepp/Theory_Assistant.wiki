@@ -19,7 +19,7 @@ F={q0};
 Now let's look closer at the individual pieces of the above description. 
 
 ## Line separators
-White space in the description of a formal automata is ignored. Statements (lines) are separated by semicolons.
+White space in the description of a formal automaton is ignored. Statements (lines) are separated by semicolons.
 
 ## The Title
 Each machine description may contain an optional title specification. The syntax for the title description is `title = "some title";`. The only valid characters in a title are alphanumeric characters (a-z, A-Z, 0-9), underscores, and white space. White space IS NOT ignored in describing a title. Please note that the title is the ONLY portion of the DFA description which is optional.
