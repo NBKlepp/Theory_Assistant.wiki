@@ -36,4 +36,4 @@ The second solution set can be found in the 'SampleGrader/` directory at `Sample
 
 # Next Steps
 
-From here take a look at the [sample autograders](https://github.com/NBKlepp/Theory_Assistant/wiki/Sample-Autograders) provided with this repo. 
+From here take a look at the [page](https://github.com/NBKlepp/Theory_Assistant/wiki/Naming-Conventions,-Jar-Files-and-Rubrics) describing the importance of a naming convention, the use of JAR files to include the TheoryAssistant package in an autograder project, and the sample rubric for the sample assignment. 
