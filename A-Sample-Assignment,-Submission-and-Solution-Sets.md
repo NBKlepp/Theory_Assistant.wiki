@@ -32,7 +32,7 @@ The first solution set can be found in the `SampleGrader/` directory at `SampleG
 
 ## The Second Solution Set 
 
-The second solution set can be found in the 'SampleGrader/` directory at `SampleGrader/data/solutions2/`. The machines which can be *used* to generate the solutions for the assignment are implemented in this directory. The languages in the assignment are all languages which are more easily understood as either the union of two simpler languages or the complement of a simpler language; those simpler languages are all implemented in the `solutions2/` directory. 
+The second solution set can be found in the `SampleGrader/` directory at `SampleGrader/data/solutions2/`. The machines which can be *used* to generate the solutions for the assignment are implemented in this directory. The languages in the assignment are all languages which are more easily understood as either the union of two simpler languages or the complement of a simpler language; those simpler languages are all implemented in the `solutions2/` directory. 
 
 # Next Steps
 
