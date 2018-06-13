@@ -1,4 +1,4 @@
-Theory Assistant was written as a tool to aid instructors and instructors' assistants in administering courses in the subject of Formal Languages and Finite Automata, specifically to provide an API and framework to assist in the automated evaluation of exercises in the subject. This document is designed as an outline on how to use the TheoryAssistant package to design an "autograder" for evaluating submissions for exercises on designing finite automata for regular languages. The autograder is implemented in the SampleGrader directory of this repository. Please refer to the code in that directory for clarification. 
+Theory Assistant was written as a tool to aid instructors and instructors' assistants in administering courses in the subject of Formal Languages and Finite Automata, specifically to provide an API and framework to assist in the automated evaluation of exercises in the subject. A "typical" assignment, consisting of four exercises, is outlined on this page. Sample submission and solution sets for the hypothetical assignment have been implemented and provided in this repo, and they are also described in this page. 
 
 # The Assignment 
 
