@@ -18,6 +18,8 @@ Each submission for an exercise in the assignment is graded according to the fol
 
 In this way, a student may receive partial credit for a submission, however the partial credit is fairly and objectively awarded for each and every submission. 
 
+# Next Steps
 
+Finally, take a look at the description of the sample [autograders](https://github.com/NBKlepp/Theory_Assistant/wiki/The-Autograders) provided with the package. 
 
 
