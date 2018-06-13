@@ -36,4 +36,4 @@ The second solution set can be found in the 'SampleGrader/` directory at `Sample
 
 # Next Steps
 
-From here take a look at the sample autograder provided with this repo. 
+From here take a look at the [sample autograders](https://github.com/NBKlepp/Theory_Assistant/wiki/Sample-Autograders) provided with this repo. 
