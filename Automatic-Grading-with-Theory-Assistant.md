@@ -24,4 +24,8 @@ The first two submission errors are toy examples of submission errors likely to 
 
 # The Solution
 
-A solution set for this assignment has also been provided in this repo. In fact, two solution sets have bee provided. The difference between the two solution sets is explained below. 
+A solution set for this assignment has also been provided in this repo. In fact, two solution sets have bee provided. Both solutions are valid, and the difference between the two solution sets is explained below. 
+
+## First Solution
+
+The first solution is a
