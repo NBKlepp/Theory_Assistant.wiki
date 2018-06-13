@@ -1,4 +1,8 @@
-The concept of an autograder is at the heart of this repository; the raison d'etre of this package is to provide a framework for creating autograders which will quickly and reliably evaluate submissions for exercises on the theory of computation. This page describes two different implementations of autograders which have been implemented and provided in this repository, both of which do the same thing but in slightly different ways. They both also use an auxiliary file describing the names of the exercises in the assignment and located at `SampleGrader/data/assignment`. The naming convention was arbitrarily chosen for this example, however in a "real-world" setting it is imperative that any submission follow the naming convention strictly to ensure the viability of the autograder. 
+This page describes how to package TheoryAssistant into a JAR file to use in an autograder, a sample grading rubric for the sample assignment, and the sample naming scheme for the assignment
+
+# The Naming Scheme 
+
+The sample autograders included in this repo use an auxiliary file describing the names of the exercises in the assignment and which is located in the `SampleGrader` directory at `SampleGrader/data/assignment`. The naming convention was arbitrarily chosen for this example, however in a "real-world" setting it is imperative that any submission follow the naming convention strictly to ensure the viability of the autograder, since the autograder will not know what files it is expected to grade if each student choses her own naming convention for her submission.
 
 # The JAR File
 
