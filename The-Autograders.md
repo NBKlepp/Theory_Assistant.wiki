@@ -1,3 +1,5 @@
+The autograder is the raison d'etre of the TheoryAssistant package. Two sample autograder programs are provided in this repo, and they are described in this page. 
+
 # The First Autograder
 
 The first autograder can be found in the `SampleGrader/` directory at `SampleGrader/src/main/scala/grader/SampleGrader1.scala`. It is intended to be used with the first sample solution set at `data/solutions1/`. The idea behind this autograder is that the "hard work" is completed by the instructor on the front end, while the auto-grader is written just to parse the solutions and submissions and compare the two for equality. This may not necessarily be the smartest use of the TheoryAssistant package, but it is a viable use of the package. 
