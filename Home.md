@@ -6,6 +6,6 @@ From there, proceed to a description of the [GrafState syntax](https://github.co
 
 Next,  see the [Sample Assignment, Submission and Solution Sets](https://github.com/NBKlepp/Theory_Assistant/wiki/A-Sample-Assignment,-Submission-and-Solution-Sets) page for a description of the sample assignment, solutions and submission sets provided in this repo and which are evaluated by the provided autograder. 
 
-After that, the 
+After that, a [quick primer](https://github.com/NBKlepp/Theory_Assistant/wiki/Naming-Conventions,-Jar-Files-and-Rubrics) on the importance of naming conventions, how to package and use a JAR file containing the TheoryAssistant package in an autograder project, as well as sample rubric for the sample assignment are all briefly explained. And finally the autograders are presented and explained in light detail. 
 
 Good luck and god speed! 
