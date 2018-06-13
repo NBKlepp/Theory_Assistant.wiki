@@ -22,10 +22,18 @@ Each of the above languages is a regular language, and as such there is a DFA wh
 
 The first two submission errors are toy examples of submission errors likely to be encountered in a submission for an assignment from a student, and both are gracefully handled in the autograder implementation. 
 
-# The Solution
+# The Solution Sets
 
 A solution set for this assignment has also been provided in this repo. In fact, two solution sets have bee provided. Both solutions are valid, and the difference between the two solution sets is explained below. 
 
-## First Solution
+## The First Solution Set
 
-The first solution is a
+The first solution set can be found in the `SampleGrader/` directory at `SampleGrader/data/solutions1/`. A machine which recognizes each of the languages described in exercises 1.4a, 1.4c, 1.5c, and 1.5d is implemented in a file in the above directory with the same name. This solution set requires slightly more work to implement than the second solution set, however its accompanying autograder is slightly easier to write and understand than the autograder written for the second solution set. 
+
+## The Second Solution Set 
+
+The second solution set can be found in the 'SampleGrader/` directory at `SampleGrader/data/solutions2/`. The machines which can be *used* to generate the solutions for the assignment are implemented in this directory. The languages in the assignment are all languages which are more easily understood as either the union of two simpler languages or the complement of a simpler language; those simpler languages are all implemented in the `solutions2/` directory. 
+
+# Next Steps
+
+From here take a look at the sample autograder provided with this repo. 
